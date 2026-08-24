@@ -1,0 +1,20 @@
+{
+  "batch_id": "0ccc88fd-37da-4ba3-9dbd-4a1e673cc4bc",
+  "device_id": "PHOTOMETER-NODE-1",
+  "channel_id": 1,
+  "num_samples": 300,
+  "units": "normalized_flux",
+  "sha256_checksum": "47fa55a34764895ebb0871b1cafeff510ce74c69cc54128f75792c3a9d6a0ee5",
+  "raw_data_file": "EXP-001_PHOTOMETER-NODE-1_0ccc88fd.npz",
+  "dropped_samples": 0,
+  "device_metadata": {
+    "sample_rate_hz": 100.0,
+    "temperature_c": 20.0
+  },
+  "environment": {
+    "temperature_c": 20.001523585398772,
+    "vibration_rms_g": 0.0007920031787519009,
+    "em_field_v_m": 0.0005,
+    "shielded": true
+  }
+}

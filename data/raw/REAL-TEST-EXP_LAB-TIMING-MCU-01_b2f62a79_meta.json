@@ -1,0 +1,20 @@
+{
+  "batch_id": "b2f62a79-f430-48c6-810c-5f63538626b9",
+  "device_id": "LAB-TIMING-MCU-01",
+  "channel_id": 1,
+  "num_samples": 100,
+  "units": "nanoseconds",
+  "sha256_checksum": "9d794b007e9eda5e2f71d80ce3c2eb3e5654fbfbbedb7e7717216a394822c43f",
+  "raw_data_file": "REAL-TEST-EXP_LAB-TIMING-MCU-01_b2f62a79.npz",
+  "dropped_samples": 0,
+  "device_metadata": {
+    "nominal_delay_ns": 5.0,
+    "driver": "SerialHardwareDriver"
+  },
+  "environment": {
+    "temperature_c": 20.001523585398772,
+    "vibration_rms_g": 0.0007920031787519009,
+    "em_field_v_m": 0.0005,
+    "shielded": true
+  }
+}
